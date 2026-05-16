@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1778327100034,
+        "author": "pephorror",
+        "type": "Gig",
+        "date": "2026-05-09",
+        "end_date": "",
+        "bands": "Silver + Hunger",
+        "venue": "Sala Even",
+        "city": "Sevilla",
+        "country": "Spain",
+        "extra_info": "",
+        "ticket_url": "https://entradium.com/events/silver-hunter-en-sevilla-sevilla",
+        "timestamp": "2026-05-09T11:45:00.034058"
+    },
+    {
+        "id": 1778327337891,
+        "author": "pephorror",
+        "type": "Gig",
+        "date": "2026-05-23",
+        "end_date": "",
+        "bands": "Palacio Metal Fest",
+        "venue": "Parque de las Marismas",
+        "city": "Los Palacios y Villafranca, Sevilla",
+        "country": "Spain",
+        "extra_info": "Demonical + Speedemon + Legion DC + Grinpad + Patxa + Inxight + Proyecto Mondraker + The Zeronaut",
+        "ticket_url": "https://entradium.com/events/palacio-metal-fest-xi",
+        "timestamp": "2026-05-09T11:48:57.891890"
+    },
+    {
+        "id": 1778327430250,
+        "author": "pephorror",
+        "type": "Gig",
+        "date": "2026-06-01",
+        "end_date": "",
+        "bands": "Malevolence + Nasty + Brothers Till We Die",
+        "venue": "Sala Custom",
+        "city": "Sevilla",
+        "country": "Spain",
+        "extra_info": "",
+        "ticket_url": "https://www.resurrectionfest.es/route/malevolence-tour-2026/",
+        "timestamp": "2026-05-09T11:50:30.250374"
+    },
+    {
+        "id": 1778327531795,
+        "author": "pephorror",
+        "type": "Gig",
+        "date": "2026-08-06",
+        "end_date": "",
+        "bands": "Helloween + Obus + Mot\u00f6rhits",
+        "venue": "Concert Music Festival",
+        "city": "Chiclanda de la Frontera, C\u00e1diz",
+        "country": "Spain",
+        "extra_info": "",
+        "ticket_url": "https://www.ticketmaster.es/event/helloween--obus--motorhits-concert-music-festival-2026-entradas/1146488578?clickId=yAnxXXwPFxyZRI63tB1-K0abUkuUgIVBh2kqVw0&irgwc=1&afsrc=1",
+        "timestamp": "2026-05-09T11:52:11.795670"
+    },
+    {
+        "id": 1778327598240,
+        "author": "pephorror",
+        "type": "Gig",
+        "date": "2026-08-08",
+        "end_date": "",
+        "bands": "In Flames + Gaerea + Employed To Serve",
+        "venue": "Sala Custom",
+        "city": "Sevilla",
+        "country": "Spain",
+        "extra_info": "",
+        "ticket_url": "https://www.resurrectionfest.es/route/in-flames-tour-2026/",
+        "timestamp": "2026-05-09T11:53:18.240552"
+    }
+]
